@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вред алкоголя</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #111;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: orange;
+    }
+
+    nav {
+      margin-top: 1rem;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: orange;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("https://images.unsplash.com/photo-1532635227-9e9e99e1e525?w=1500") no-repeat center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 6rem 2rem;
+    }
+
+    .hero h2 {
+      font-size: 2.2rem;
+      color: orange;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    h2 {
+      color: orange;
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: #f5f5f5;
+      margin: 10px 0;
+      padding: 1rem;
+      border-left: 5px solid orange;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .stat {
+      background: #f5f5f5;
+      padding: 2rem;
+      border-radius: 10px;
+    }
+
+    .stat h3 {
+      color: orange;
+      font-size: 2rem;
+    }
+
+    .myths {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .myths div {
+      background: #f9f9f9;
+      padding: 1.5rem;
+      border-radius: 10px;
+    }
+
+    .advice ul li {
+      background: #fff3e0;
+      border-left: 5px solid #111;
+    }
+
+    .resources ul li {
+      background: #e9f5ff;
+      border-left: 5px solid orange;
+    }
+
+    button {
+      background: orange;
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #cc7000;
+    }
+
+    .fact {
+      margin-top: 20px;
+      font-style: italic;
+      color: #333;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: orange;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Вред алкоголя</h1>
+    <nav>
+      <a href="#about">О проблеме</a>
+      <a href="#stats">Статистика</a>
+      <a href="#effects">Последствия</a>
+      <a href="#myths">Мифы</a>
+      <a href="#advice">Советы</a>
+      <a href="#resources">Помощь</a>
+      <a href="#facts">Факты</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Алкоголь — враг здоровья</h2>
+    <p>Каждая рюмка может стоить вам будущего.</p>
+  </section>
+
+  <div class="container" id="about">
+    <h2>Почему алкоголь опасен?</h2>
+    <p>
+      Алкоголь разрушает здоровье, влияет на психику и снижает качество жизни. 
+      Он вызывает зависимость и становится причиной множества болезней и социальных проблем.
+    </p>
+  </div>
+
+  <div class="container" id="stats">
+    <h2>Статистика</h2>
+    <div class="stats">
+      <div class="stat">
+        <h3>3 млн+</h3>
+        <p>смертей ежегодно от алкоголя</p>
+      </div>
+      <div class="stat">
+        <h3>200+</h3>
+        <p>болезней связаны с алкоголем</p>
+      </div>
+      <div class="stat">
+        <h3>25%</h3>
+        <p>ДТП происходят по вине пьяных водителей</p>
+      </div>
+      <div class="stat">
+        <h3>15 лет</h3>
+        <p>в среднем сокращается жизнь алкоголика</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="effects">
+    <h2>Последствия употребления</h2>
+    <ul>
+      <li>Повреждение печени и сердца</li>
+      <li>Проблемы с памятью и психикой</li>
+      <li>Увеличение риска несчастных случаев</li>
+      <li>Социальные и семейные конфликты</li>
+      <li>Разрушение личности и зависимость</li>
+    </ul>
+  </div>
+
+  <div class="container" id="myths">
+    <h2>Мифы и правда</h2>
+    <div class="myths">
+      <div>
+        <h3>Миф</h3>
+        <p>"Алкоголь в малых дозах полезен"</p>
+        <h3>Правда</h3>
+        <p>Научные исследования доказали, что даже малые дозы вредны для организма.</p>
+      </div>
+      <div>
+        <h3>Миф</h3>
+        <p>"Алкоголь помогает расслабиться"</p>
+        <h3>Правда</h3>
+        <p>Эффект кратковременный, но последствия для нервной системы долговременные.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container advice" id="advice">
+    <h2>Как избежать зависимости?</h2>
+    <ul>
+      <li>Не используйте алкоголь как средство снятия стресса.</li>
+      <li>Находите альтернативы — спорт, творчество, отдых.</li>
+      <li>Общайтесь с людьми, ведущими здоровый образ жизни.</li>
+      <li>Обращайтесь за помощью при первых признаках зависимости.</li>
+    </ul>
+  </div>
+
+  <div class="container resources" id="resources">
+    <h2>Где получить помощь?</h2>
+    <ul>
+      <li>Телефон доверия: <b>8-800-200-0-122</b></li>
+      <li>Наркологическая помощь: <a href="#">официальный сайт Минздрава</a></li>
+      <li>Поддержка близких и групп анонимных алкоголиков.</li>
+    </ul>
+  </div>
+
+  <div class="container" id="facts">
+    <h2>Интересный факт</h2>
+    <button onclick="showFact()">Показать факт</button>
+    <p class="fact" id="factText"></p>
+  </div>
+
+  <footer>
+    <p>© 2025 Антиалкогольный проект | <a href="#">Контакты</a></p>
+  </footer>
+
+  <script>
+    const facts = [
+      "Алкоголь ежегодно уносит более 3 миллионов жизней по всему миру.",
+      "Злоупотребление алкоголем увеличивает риск более 200 заболеваний.",
+      "Алкоголь замедляет реакцию и ухудшает концентрацию.",
+      "У подростков алкоголь разрушает нервную систему особенно быстро.",
+      "В среднем, пьющий человек живет на 10–15 лет меньше."
+    ];
+
+    function showFact() {
+      const factText = document.getElementById("factText");
+      const randomFact = facts[Math.floor(Math.random() * facts.length)];
+      factText.textContent = randomFact;
+    }
+  </script>
+</body>
+</html>
